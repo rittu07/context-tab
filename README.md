@@ -19,7 +19,7 @@ ContextTab is a productivity extension designed to manage your browser tabs base
 
 1.  Clone the repository:
     ```bash
-    git clone https://github.com/yourusername/context-tab-manager.git
+    git clone https://github.com/rittu07/context-tab-manager.git
     ```
 2.  Open Chrome and navigate to `chrome://extensions/`.
 3.  Enable **Developer mode**.
@@ -30,3 +30,4 @@ ContextTab is a productivity extension designed to manage your browser tabs base
 -   Open the Side Panel in Chrome and select "ContextTab".
 -   Create a new context for your current task.
 -   Move tabs into this context or switch to another context to hide current tabs and restore the other one's environment.
+
