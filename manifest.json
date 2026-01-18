@@ -1,0 +1,27 @@
+{
+    "manifest_version": 3,
+    "name": "ContextTab - Project Workspace Manager",
+    "version": "1.0",
+    "description": "Project-based workspace manager with Deep Freeze technology.",
+    "permissions": [
+        "sidePanel",
+        "tabs",
+        "tabGroups",
+        "storage",
+        "favicon"
+    ],
+    "background": {
+        "service_worker": "background.js"
+    },
+    "side_panel": {
+        "default_path": "sidepanel.html"
+    },
+    "action": {
+        "default_title": "Open ContextTab"
+    },
+    "icons": {
+        "16": "icons/icon16.png",
+        "48": "icons/icon48.png",
+        "128": "icons/icon128.png"
+    }
+}

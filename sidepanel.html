@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ContextTab</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <div class="header-content">
+                <h1>ContextTab</h1>
+                <div class="actions">
+                    <button id="refresh-btn" class="icon-btn" title="Refresh Open Tabs">↻</button>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <!-- Active Workspaces Section -->
+            <section class="section active-section">
+                <div class="section-header">
+                    <h2>Open Contexts</h2>
+                    <div style="display:flex; gap:8px;">
+                        <button id="manage-rules-btn" class="icon-btn small"
+                            title="Manage Custom Categories">⚙️</button>
+                        <button id="add-group-btn" class="icon-btn small" title="New Workspace">+</button>
+                        <button id="ai-organize-btn" class="accent-btn small">
+                            <span class="sparkle">✨</span> Auto-Group
+                        </button>
+                    </div>
+                </div>
+                <div id="rules-area" class="workspace-card hidden"
+                    style="margin-bottom:12px; border-color: var(--primary-accent);">
+                    <div class="card-header">
+                        <span class="workspace-title">Custom Categories</span>
+                    </div>
+                    <div style="display:flex; gap:4px; margin-bottom:8px;">
+                        <input type="text" id="new-cat-name" placeholder="Name" style="width:30%; font-size:12px;">
+                        <input type="text" id="new-cat-keys" placeholder="Keywords (comma sep)"
+                            style="flex:1; font-size:12px;">
+                        <button id="save-rule-btn" class="card-btn open" style="flex:0 0 auto;">+</button>
+                    </div>
+                    <div id="custom-rules-list" style="display:flex; flex-wrap:wrap; gap:4px;"></div>
+                </div>
+                <div id="open-tabs-list" class="workspace-list">
+                    <!-- Dynamic Content -->
+                </div>
+            </section>
+
+            <!-- Frozen Workspaces Section -->
+            <section class="section frozen-section">
+                <div class="section-header">
+                    <h2>Deep Frozen ❄️</h2>
+                </div>
+                <div id="frozen-list" class="workspace-list">
+                    <!-- Dynamic Content -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Creation Modal -->
+        <div id="modal" class="modal hidden">
+            <div class="modal-content">
+                <h3>Create Workspace</h3>
+                <input type="text" id="workspace-name-input" placeholder="e.g. Vacation Plans">
+                <div class="modal-actions">
+                    <button id="modal-cancel">Cancel</button>
+                    <button id="modal-save" class="accent-btn">Save</button>
+                </div>
+            </div>
+        </div>
+
+    </div>
+    <script type="module" src="sidepanel.js"></script>
+</body>
+
+</html>
